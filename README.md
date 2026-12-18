@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=220&section=header&text=LeetCode%20%E2%86%92%20GitHub%20Sync&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Every%20accepted%20solution%2C%20committed%20the%20moment%20it%20passes&descAlignY=58&descSize=18" width="100%" alt="LeetCode → GitHub Sync"/>
+<img src="assets/banner.svg" width="100%" alt="LeetCode → GitHub Sync: from code to commit"/>
 
 <a href="#-quick-start">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F89820&center=true&vCenter=true&width=720&lines=Solve+on+LeetCode.+Get+a+GitHub+commit.;One+commit+%E2%80%A2+solution+%2B+index+%2B+README;18+languages+%E2%80%A2+one+repository+each;No+server.+No+tracking.+Just+your+token." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF9933&center=true&vCenter=true&width=720&lines=Solve+on+LeetCode.+Get+a+GitHub+commit.;One+commit+%E2%80%A2+solution+%2B+index+%2B+README;18+languages+%E2%80%A2+one+repository+each;No+server.+No+tracking.+Just+your+token." alt="Typing animation"/>
 </a>
 
 <br/>
@@ -561,6 +561,6 @@ Released under the [MIT License](LICENSE). Use it, fork it, build on it.
 <a href="https://github.com/Prajin19"><img src="https://img.shields.io/badge/GitHub-Prajin19-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5382a1,100:f89820&height=120&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>

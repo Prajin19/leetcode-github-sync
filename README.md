@@ -36,7 +36,7 @@
 - [How you know it worked](#-how-you-know-it-worked)
 - [Supported languages](#-supported-languages)
 - [How it works](#%EF%B8%8F-how-it-works)
-- [Project structure](#-project-structure)
+- [Project structure](#%EF%B8%8F-project-structure)
 - [A tour of the code](#-a-tour-of-the-code)
 - [Technologies & APIs used](#-technologies--apis-used)
 - [Developer tools](#%EF%B8%8F-developer-tools)

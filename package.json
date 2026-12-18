@@ -1,0 +1,17 @@
+{
+  "name": "leetcode-github-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that pushes accepted LeetCode solutions to a GitHub repository.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "readme": "node tools/build-readme.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Prajin19/leetcode-github-sync.git"
+  }
+}

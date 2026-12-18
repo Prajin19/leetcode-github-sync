@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LeetCode → GitHub Sync · Settings</title>
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    main { max-width: 640px; margin: 32px auto; padding: 0 20px; }
+    ol { color: var(--muted); padding-left: 20px; }
+    h2 { font-size: 15px; margin: 22px 0 2px; }
+    .route { display: grid; grid-template-columns: 150px 1fr 110px 36px; gap: 8px; align-items: end; margin-top: 10px; }
+    .route label { margin: 0 0 4px; font-size: 12px; }
+    .route:not(:first-child) label { display: none; }
+    select { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font: inherit; background: #fff; }
+    .remove { padding: 7px 0; color: var(--err); font-size: 16px; line-height: 1; }
+    #addRoute { margin-top: 10px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>LeetCode <span>→</span> GitHub Sync</h1>
+  <p class="sub">Every accepted submission is committed automatically to the repository you choose for its language.</p>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <label class="toggle"><input type="checkbox" id="enabled"> Sync is on</label>
+
+  <h2>Languages &amp; repositories</h2>
+  <p class="sub" style="margin:0">Pick a language and paste the GitHub repository its solutions should go to. SQL covers MySQL, MS SQL Server, Oracle and PostgreSQL.</p>
+  <div id="routes"></div>
+  <button id="addRoute" type="button">+ Add language</button>
+
+  <label for="leetcodeUser">LeetCode username</label>
+  <input type="text" id="leetcodeUser" placeholder="your-leetcode-username">
+
+  <label for="token">GitHub token <small>(stored only in this browser, used for every repository above)</small></label>
+  <input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+  <ol>
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a>.</li>
+    <li>Repository access: <b>Only select repositories</b> → select <b>every</b> solutions repo listed above.</li>
+    <li>Permissions → Repository → <b>Contents: Read and write</b>. Generate, then paste it here.</li>
+  </ol>
+
+  <div class="actions">
+    <button class="primary" id="save">Save &amp; connect</button>
+  </div>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>
